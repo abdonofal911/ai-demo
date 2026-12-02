@@ -12,10 +12,9 @@
     "android": {
       "package": "com.abdulrahman.offlineaidemo",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "monochromeImage": "./assets/android-icon-monochrome.png",
+        "backgroundColor": "#1D4ED8"
       },
       "predictiveBackGestureEnabled": false
     },
@@ -44,11 +43,21 @@
           }
         }
       ],
-      "expo-asset"
+      "expo-asset",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#1D4ED8"
+        }
+      ]
     ],
     "scheme": "offlineaidemo",
     "experiments": {
       "typedRoutes": true
-    }
+    },
+    "primaryColor": "#1D4ED8"
   }
 }
